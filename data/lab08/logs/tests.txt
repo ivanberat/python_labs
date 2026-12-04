@@ -1,0 +1,27 @@
+$ python3 -m unittest discover -s tests -p test_lab08.py -v
+test_csv_error_row_number (test_lab08.SerializationTests.test_csv_error_row_number) ... ok
+test_csv_headers_and_missing_gpa (test_lab08.SerializationTests.test_csv_headers_and_missing_gpa) ... ok
+test_csv_import (test_lab08.SerializationTests.test_csv_import) ... ok
+test_empty_list (test_lab08.SerializationTests.test_empty_list) ... ok
+test_invalid_json_and_wrong_root (test_lab08.SerializationTests.test_invalid_json_and_wrong_root) ... ok
+test_json_export_validates_before_write (test_lab08.SerializationTests.test_json_export_validates_before_write) ... ok
+test_roundtrip (test_lab08.SerializationTests.test_roundtrip) ... ok
+test_strict_invalid_record (test_lab08.SerializationTests.test_strict_invalid_record) ... ok
+test_age (test_lab08.StudentTests.test_age) ... ok
+test_bad_dates (test_lab08.StudentTests.test_bad_dates) ... ok
+test_copy_and_from_dict (test_lab08.StudentTests.test_copy_and_from_dict) ... ok
+test_empty_text_and_types (test_lab08.StudentTests.test_empty_text_and_types) ... ok
+test_fields (test_lab08.StudentTests.test_fields) ... ok
+test_format_student (test_lab08.StudentTests.test_format_student) ... ok
+test_gpa_boundaries (test_lab08.StudentTests.test_gpa_boundaries) ... ok
+test_gpa_errors (test_lab08.StudentTests.test_gpa_errors) ... ok
+test_leap_year (test_lab08.StudentTests.test_leap_year) ... ok
+test_missing_extra_fields_and_wrong_container (test_lab08.StudentTests.test_missing_extra_fields_and_wrong_container) ... ok
+test_update (test_lab08.StudentTests.test_update) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.005s
+
+OK
+
+Код выхода: 0

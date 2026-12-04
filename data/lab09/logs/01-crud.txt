@@ -1,0 +1,14 @@
+python_labs % python3 -m src.lab09.cli_students add --fio "Иванов Иван Иванович" --birthdate 2007-09-20 --group БИВТ-26-6-2 --gpa 4.3
+Добавлен: Иванов И.И. (БИВТ-26-6-2), 19 лет, GPA 4.30
+python_labs % python3 -m src.lab09.cli_students add --fio "Петрова Анна Сергеевна" --birthdate 2006-04-15 --group БИВТ-26-6-1 --gpa 4.8
+Добавлен: Петрова А.С. (БИВТ-26-6-1), 20 лет, GPA 4.80
+python_labs % python3 -m src.lab09.cli_students list --sort gpa
+Иванов И.И. (БИВТ-26-6-2), 19 лет, GPA 4.30
+Петрова А.С. (БИВТ-26-6-1), 20 лет, GPA 4.80
+python_labs % python3 -m src.lab09.cli_students find --q иВаНоВ
+Иванов И.И. (БИВТ-26-6-2), 19 лет, GPA 4.30
+python_labs % python3 -m src.lab09.cli_students update --fio "Иванов Иван Иванович" --gpa 4.6
+Обновлён: Иванов Иван Иванович
+python_labs % python3 -m src.lab09.cli_students remove --fio "Петрова Анна Сергеевна"
+Удалено записей: 1
+python_labs %

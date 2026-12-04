@@ -1,0 +1,13 @@
+python_labs % python3 --version
+Python 3.13.0
+python_labs % python3 -m unittest discover -s tests -p test_lab09.py -q
+----------------------------------------------------------------------
+Ran 25 tests in 1.504s
+
+OK
+python_labs % python3 -m unittest discover -s tests -p test_lab08.py -q
+----------------------------------------------------------------------
+Ran 19 tests in 0.005s
+
+OK
+python_labs %

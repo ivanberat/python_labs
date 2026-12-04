@@ -1,0 +1,8 @@
+python_labs % python3 -m src.lab09.cli_students list
+Иванов И.И. (БИВТ-26-6-2), 19 лет, GPA 4.60
+python_labs % python3 -m src.lab09.cli_students list --sort fio
+Иванов И.И. (БИВТ-26-6-2), 19 лет, GPA 4.60
+python_labs % cat data/lab09/students.csv
+fio,birthdate,group,gpa
+Иванов Иван Иванович,2007-09-20,БИВТ-26-6-2,4.6
+python_labs %

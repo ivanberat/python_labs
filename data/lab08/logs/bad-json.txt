@@ -1,0 +1,5 @@
+$ python3 -m src.lab08.check bad-json
+ЛР8. Политика strict при чтении students_bad.json
+Ожидаемая ошибка ValueError: Запись №2: birthdate: дата неверна или не существует
+
+Код выхода: 0

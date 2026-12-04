@@ -1,0 +1,13 @@
+python_labs % python3 -m src.lab09.cli_students add --fio "Сидоров Павел" --birthdate 2007-05-14 --group БИВТ-26-6-2 --gpa 7
+Ошибка: gpa: средний балл должен быть от 0 до 5
+python_labs % echo $?
+1
+python_labs % python3 -m src.lab09.cli_students add --fio "Сидоров Павел" --birthdate 2003-02-30 --group БИВТ-26-6-2 --gpa 4
+Ошибка: birthdate: дата неверна или не существует
+python_labs % echo $?
+1
+python_labs % python3 -m src.lab09.cli_students update --fio "Несуществующий студент" --gpa 4
+Ошибка: Студент не найден: Несуществующий студент
+python_labs % echo $?
+1
+python_labs %

@@ -5,6 +5,9 @@ def linear_search(nums: list[int], x: int) -> int:
             return index
     return -1
 
+100 1
+200 2
+
 
 def binary_search(sorted_nums: list[int], x: int) -> int:
     """Возвращает индекс любого вхождения x или -1.
