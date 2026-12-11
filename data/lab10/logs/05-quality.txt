@@ -1,0 +1,11 @@
+python3 -m mypy --strict --follow-imports=silent --explicit-package-bases src/lab10
+Success: no issues found in 4 source files
+
+
+python3 -m ruff check --isolated --select E4,E7,E9,F,I src/lab10 tests/test_lab10.py
+All checks passed!
+
+
+python3 -m ruff format --isolated --check src/lab10 tests/test_lab10.py
+6 files already formatted
+

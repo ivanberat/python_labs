@@ -1,0 +1,13 @@
+python3 -m unittest discover -s tests -p test_lab10.py -q
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.279s
+
+OK
+
+python3 -m unittest discover -s tests -p test_lab*.py -q
+
+----------------------------------------------------------------------
+Ran 73 tests in 1.613s
+
+OK

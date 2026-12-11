@@ -1,0 +1,15 @@
+>>> st = []
+>>> stack_push(st, 10); stack_push(st, 20)
+>>> stack_peek(st), stack_pop(st), st, stack_is_empty(st)
+(20, 20, [10], False)
+>>> stack_pop(st), stack_is_empty(st), stack_peek(st)
+(10, True, None)
+>>> q = deque()
+>>> queue_enqueue(q, 10); queue_enqueue(q, 20)
+>>> queue_peek(q), queue_dequeue(q), list(q), queue_is_empty(q)
+(10, 10, [20], False)
+>>> queue_dequeue(q), queue_is_empty(q), queue_peek(q)
+(20, True, None)
+>>> [(s, is_balanced(s)) for s in ("([]{})", "([)]", "((", "", "a[1] + (b)")]
+[('([]{})', True), ('([)]', False), ('((', False), ('', True), ('a[1] + (b)', True)]
+>>> exit()

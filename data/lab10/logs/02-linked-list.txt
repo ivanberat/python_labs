@@ -1,0 +1,17 @@
+>>> head = ll_from_list([1, 2, 3])
+>>> ll_repr(head)
+'[1] -> [2] -> [3] -> None'
+>>> head = ll_reverse(head)
+>>> ll_repr(head)
+'[3] -> [2] -> [1] -> None'
+>>> head = ll_prepend(head, 0)
+>>> head = ll_append(head, 4)
+>>> head = ll_insert(head, 2, 9)
+>>> ll_repr(head)
+'[0] -> [3] -> [9] -> [2] -> [1] -> [4] -> None'
+>>> head = ll_remove(head, 9)
+>>> ll_to_list(head), ll_length(head)
+([0, 3, 2, 1, 4], 5)
+>>> ll_repr(None), ll_to_list(None), ll_length(None)
+('None', [], 0)
+>>> exit()
