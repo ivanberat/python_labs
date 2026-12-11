@@ -86,7 +86,3 @@ python3 -m unittest discover -s tests -p test_lab10.py -q
 
 ![Результат тестов](../../images/lab10/img04.jpg)
 
-## Источники
-
-- [Официальное задание](https://github.com/outtathe/python_bivt/tree/main/src/lab10).
-- [Пример ЛР10](https://github.com/Sergrutter/python_labs/tree/main/src/lab10).
